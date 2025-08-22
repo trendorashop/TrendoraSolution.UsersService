@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Trendora.API", "Trendora.API\Trendora.API.csproj", "{3ABE1ED3-B49A-4604-BB38-21E8DA2B9049}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Trendora.Infrastructure", "Trendora.Infrastructure\Trendora.Infrastructure.csproj", "{43749C61-801C-498A-B964-E5D4572F7489}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Trendora.Core", "Trendora.Core\Trendora.Core.csproj", "{899959C4-38D1-48DB-8B67-4629A72D2BCD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3ABE1ED3-B49A-4604-BB38-21E8DA2B9049}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3ABE1ED3-B49A-4604-BB38-21E8DA2B9049}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3ABE1ED3-B49A-4604-BB38-21E8DA2B9049}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3ABE1ED3-B49A-4604-BB38-21E8DA2B9049}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43749C61-801C-498A-B964-E5D4572F7489}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43749C61-801C-498A-B964-E5D4572F7489}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43749C61-801C-498A-B964-E5D4572F7489}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43749C61-801C-498A-B964-E5D4572F7489}.Release|Any CPU.Build.0 = Release|Any CPU
+		{899959C4-38D1-48DB-8B67-4629A72D2BCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{899959C4-38D1-48DB-8B67-4629A72D2BCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{899959C4-38D1-48DB-8B67-4629A72D2BCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{899959C4-38D1-48DB-8B67-4629A72D2BCD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
