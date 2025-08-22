@@ -1,0 +1,1 @@
+# TrendoraSolution.UsersService
